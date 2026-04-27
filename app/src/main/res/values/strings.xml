@@ -1,3 +1,18 @@
 <resources>
-    <string name="app_name">HelloWorld</string>
+    <string name="app_name">Sakura Garden</string>
+    <string name="sakura_kanji">桜</string>
+    <string name="sakura_garden">Sakura Garden</string>
+    <string name="welcome_msg">Selamat Datang di Taman Sakura</string>
+    <string name="btn_explore">Mulai Jelajah</string>
+    <string name="copyright">© 2024 Nihon App</string>
+
+    <string name="menu_kanji">メニュー</string>
+    <string name="menu_title">Menu Pilihan</string>
+    <string name="sakura_title">Sakura (Cherry Blossom)</string>
+    <string name="sakura_desc_short">Lihat keindahan bunga sakura</string>
+    <string name="torii_title">Torii Gate</string>
+    <string name="torii_desc_short">Gerbang tradisional Jepang</string>
+    <string name="btn_back">Kembali</string>
+
+    <string name="btn_close">Tutup</string>
 </resources>

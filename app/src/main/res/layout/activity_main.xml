@@ -3,37 +3,30 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="32dp"
-    android:gravity="center">
+    android:gravity="center"
+    android:background="#FFF0F5"
+    android:padding="20dp">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Halaman Login"
-        android:textSize="24sp"
+        android:text="SAKURA APP"
+        android:textSize="30sp"
         android:textStyle="bold"
-        android:layout_marginBottom="32dp" />
+        android:textColor="@color/pink_tua" />
 
-    <EditText
-        android:id="@+id/etEmail"
-        android:layout_width="match_parent"
+    <TextView
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:hint="Email"
-        android:inputType="textEmailAddress"
-        android:layout_marginBottom="16dp" />
-
-    <EditText
-        android:id="@+id/etPassword"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Password"
-        android:inputType="textPassword"
-        android:layout_marginBottom="24dp" />
+        android:text="Selamat Datang di Jepang"
+        android:layout_marginBottom="30dp" />
 
     <Button
-        android:id="@+id/btnLogin"
+        android:id="@+id/btnMasuk"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Login" />
+        android:text="MASUK KE MENU"
+        android:backgroundTint="@color/pink_tua"
+        android:textColor="@color/putih_bersih" />
 
 </LinearLayout>
